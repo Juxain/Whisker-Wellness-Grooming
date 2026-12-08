@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<!-- 
+		Final Project CMIS 410
+		Author: Jason Nguyen
+		Date: November 12, 2026
+	-->
+
+<meta http-equiv = "Content-Type" content = "text/html; charset=utf-8" />
+<title>Reviews - Whisker Wellness Grooming</title>
+   <link href="styles.css" rel="stylesheet" />
+   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&family=Patrick+Hand+SC&display=swap" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<div id = "container"> 
+
+<header> 
+
+<a href="index.html"><img src="images/WWGlogo.png" alt="Whisker Wellness Grooming cat logo"/></a>
+<h1>WHISKER WELLNESS GROOMING</h1>
+
+</header> 
+
+<!-- navigation bar -->
+
+<nav> 
+	<ul>
+	  <li><a href = "index.html">HOME</a></li>
+	  <li><a href = "services.html">SERVICES</a></li>
+	  <li><a href = "contact.html">CONTACT US</a></li>
+	  <li><a href = "reviews.html" aria-current="page">REVIEWS</a></li>
+	</ul>
+</nav> 
+ 
+<!-- customer reviews -->
+ 
+<article id ="review"> 
+
+<h2>Write A Review</h2>
+
+<form action="mailto:ABC123@gmail.com" method="post" enctype="text/plain">
+
+	<label for="commBox">Your Review</label>
+		<textarea name="custExp" id="commBox" placeholder="Tell us your experience at Whisker Wellness Grooming and how we could improve. Thank you!"></textarea>
+	
+	<button type="submit">Submit Review</button>
+	
+	<label for="rate">Leave A Rating</label>
+		<select id="rate" name="rate">
+			<option>★★★★★</option>
+			<option>★★★★☆</option>
+			<option>★★★☆☆</option>
+			<option>★★☆☆☆</option>
+			<option>★☆☆☆☆</option>
+		</select>
+		
+</form>
+
+<h2>Read A Review</h2>
+
+<h3>Emily P.<span class="stars">★★★★★</span></h3>
+	<p>"My cat usually gets very nervous around strangers, but the staff made her feel 
+	comfortable right away. She came home looking beautiful and smelling amazing! I will 
+	definitely be coming back."
+	</p>
+<h3>Michael T.<span class="stars">★★★★★</span></h3> 
+	<p>"Excellent service! They did a fantastic job grooming my long-haired cat. Her coat
+	was so soft, clean, and free of tangles. Highly recommend!"
+	</p>
+<h3>Sophia M.<span class="stars">★★★★★</span></h3>
+	<p>"I've been looking for a groomer I can trust, and I'm so glad I found Whisker 
+	Wellness. They were patient, professional, and genuinely caring toward my cat."
+	</p>
+<h3>James A.<span class="stars">★★★★☆</span></h3>
+	<p>"My cat absolutely hates bath time at home, so having professionals take care of 
+	it was a lifesaver. Great experience from start to finish!"
+	</p>
+<h3>Olivia B.<span class="stars">★★★★☆</span></h3>
+	<p>"Very friendly staff and a clean, welcoming environment. They took their time and 
+	made sure my cat was comfortable throughout the appointment."
+	</p>
+<h3>Daniel W.<span class="stars">★★★★☆</span></h3>
+	<p>"I brought in my older cat for a grooming appointment, and they handled him with 
+	so much patience. It means a lot knowing my pet is in good hands."
+	</p>
+<h3>Ava R.<span class="stars">★★★★☆</span></h3>
+	<p>"Fantastic experience! My cat's fur was badly matted, and they did an amazing job 
+	getting everything cleaned up. She looks like a completely different cat!"
+	</p>
+	
+</article>
+
+<!-- imbedded video -->
+
+<aside id="video"> 
+
+<h2>Meet the Shop</h2>
+
+<div class="video-grid">
+
+	<video controls preload="metadata" aria-label="cat being brushed">
+		<source src="videos/cat_comb.mp4" type="video/mp4" />
+		Your browser does not support video. <a href="videos/cat_comb.mp4">Download the video</a>
+	</video>
+	
+	<video controls preload="metadata" aria-label="cat being shaved">
+		<source src="videos/cat_shave.mp4" type="video/mp4" />
+		Your browser does not support video. <a href="videos/cat_shave.mp4">Download the video</a>
+	</video>
+	
+	<video controls preload="metadata" aria-label="cat getting a checkup">
+		<source src="videos/cat_checkup.mp4" type="video/mp4" />
+		Your browser does not support video. <a href="videos/cat_checkup.mp4">Download the video</a>
+	</video>
+
+</div>
+
+</aside>   
+
+<!-- footer -->
+
+<footer> 
+
+	EMAIL: <a href="mailto:ABC123@gmail.com">ABC123@gmail.com</a> |
+	PHONE: <a href="tel:+11233214321">(123)-321-4321 </a> |
+	<a href ="https://facebook.com" target="_blank">Facebook</a> | <a href = "https://instagram.com" target="_blank">Instagram</a>
+
+</footer>  
+
+</div> <!-- end container -->
+
+</body>
+</html>
